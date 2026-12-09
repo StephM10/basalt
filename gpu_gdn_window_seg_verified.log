@@ -1,0 +1,39 @@
+Running Basalt's segmented GDN checks
+n_embd 5120 segments 1 1: bitwise
+n_embd 5120 segments 5 3: bitwise
+n_embd 5120 segments 8 8: bitwise
+n_embd 5120 segments 2 14: bitwise
+n_embd 5120 segments 16: bitwise
+n_embd 5120 segments 4 4 4: bitwise
+n_embd 5120 segments 9 7: bitwise
+n_embd 2560 segments 1 1: bitwise
+n_embd 2560 segments 5 3: bitwise
+n_embd 2560 segments 8 8: bitwise
+n_embd 2560 segments 2 14: bitwise
+n_embd 2560 segments 16: bitwise
+n_embd 2560 segments 4 4 4: bitwise
+n_embd 2560 segments 9 7: bitwise
+n_embd 2048 segments 1 1: bitwise
+n_embd 2048 segments 5 3: bitwise
+n_embd 2048 segments 8 8: bitwise
+n_embd 2048 segments 2 14: bitwise
+n_embd 2048 segments 16: bitwise
+n_embd 2048 segments 4 4 4: bitwise
+n_embd 2048 segments 9 7: bitwise
+n_embd 5120 segments 1 1, dst, silu, in place: bitwise
+n_embd 5120 segments 5 3, dst, silu, in place: bitwise
+n_embd 5120 segments 8 8, dst, silu, in place: bitwise
+n_embd 5120 segments 2 14, dst, silu, in place: bitwise
+n_embd 5120 segments 16, dst, silu, in place: bitwise
+n_embd 5120 segments 4 4 4, dst, silu, in place: bitwise
+n_embd 5120 segments 9 7, dst, silu, in place: bitwise
+n_embd 2560 segments 6 3, dst, in place: bitwise
+n_embd 5120 segments 1 1, dst, silu, in place, tree: bitwise
+n_embd 5120 segments 5 3, dst, silu, in place, tree: bitwise
+n_embd 5120 segments 8 8, dst, silu, in place, tree: bitwise
+n_embd 5120 segments 2 14, dst, silu, in place, tree: bitwise
+n_embd 5120 segments 16, dst, silu, in place, tree: bitwise
+n_embd 5120 segments 4 4 4, dst, silu, in place, tree: bitwise
+n_embd 5120 segments 9 7, dst, silu, in place, tree: bitwise
+n_embd 2560 segments 8 5 3, tree: bitwise
+PASS
